@@ -109,6 +109,12 @@ Last Auto-Sync   :: 2026-12-22 00:39 UTC
 ```
 <!-- STATS:END -->
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mohslimm/mohslimm/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mohslimm/mohslimm/output/github-contribution-grid-snake.svg" />
+  <img alt="Contribution graph snake animation" src="https://raw.githubusercontent.com/mohslimm/mohslimm/output/github-contribution-grid-snake.svg" />
+</picture>
+
 ---
 
 ### Engineering Philosophy
