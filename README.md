@@ -1,10 +1,10 @@
 # Mohamed Slimani
 
-**Senior Full-Stack, AI Systems & DevOps Engineer | Founder — Stepping Stones Agency**  
-Algiers, Algeria • Building Production SaaS, Autonomous AI Workflows & Quiet Luxury Web Systems  
+**Senior Full-Stack, AI Systems & DevOps Engineer | Founder — Stepping Stones Agency**
+Algiers, Algeria • Building Production SaaS, Autonomous AI Workflows & Quiet Luxury Web Systems
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-161b22?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-slimani-/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-161b22?style=flat-square&logo=googlechrome&logoColor=white)](https://neo-slim-portfolio.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-161b22?style=flat-square&logo=googlechrome&logoColor=white)](https://mohamedslimani.com)
 [![GitHub](https://img.shields.io/badge/GitHub-161b22?style=flat-square&logo=github&logoColor=white)](https://github.com/mohslimm)
 [![Agency](https://img.shields.io/badge/Stepping%20Stones-161b22?style=flat-square&logo=vercel&logoColor=white)](https://github.com/mohslimm/SteppingStones-Agency)
 [![Email](https://img.shields.io/badge/Email-161b22?style=flat-square&logo=microsoftoutlook&logoColor=white)](mailto:mohslimm2001@gmail.com)
@@ -36,7 +36,7 @@ DevOps & Trading     :: Docker, GitHub Actions CI/CD, Linux/Alpine, MetaTrader 5
 ### Production Systems & Architectural Case Studies
 
 #### 01 // NEOSLIM PORTFOLIO — Quiet Luxury Engineering Showcase
-* **Repository:** [mohslimm/NeoSlim-Portfolio](https://github.com/mohslimm/NeoSlim-Portfolio) • **Live:** [neo-slim-portfolio.vercel.app](https://neo-slim-portfolio.vercel.app)
+* **Repository:** [mohslimm/NeoSlim-Portfolio](https://github.com/mohslimm/NeoSlim-Portfolio) • **Live:** [mohamedslimani.com](https://mohamedslimani.com)
 * **Stack:** `TypeScript` • `React 19` • `Tailwind CSS v4` • `Framer Motion` • `Vercel`
 * **Editorial Design System:** Custom Quiet Luxury visual architecture built on obsidian Void surfaces, mineral warm typography, and restrained gold accents.
 * **Performance-First Motion:** GPU-composited `transform`/`opacity` choreography respecting `prefers-reduced-motion`, modular architecture, and strict TypeScript typing.
