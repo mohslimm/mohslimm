@@ -1,7 +1,7 @@
 # Mohamed Slimani
 
 **Senior Full-Stack, AI Systems & DevOps Engineer | Founder — Stepping Stones Agency**
-Algiers, Algeria • Building Production SaaS, Autonomous AI Workflows & Quiet Luxury Web Systems
+Montreal, QC, Canada • Building Production SaaS, Autonomous AI Workflows & Quiet Luxury Web Systems
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-161b22?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-slimani-/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-161b22?style=flat-square&logo=googlechrome&logoColor=white)](https://mohamedslimani.com)
