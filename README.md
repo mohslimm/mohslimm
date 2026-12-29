@@ -42,7 +42,7 @@ DevOps & Trading     :: Docker, GitHub Actions CI/CD, Linux/Alpine, MetaTrader 5
 * **Performance-First Motion:** GPU-composited `transform`/`opacity` choreography respecting `prefers-reduced-motion`, modular architecture, and strict TypeScript typing.
 
 #### 02 // STEPPING STONES AGENCY — AI & Creative Agency Platform
-* **Repository:** [mohslimm/SteppingStones-Agency](https://github.com/mohslimm/SteppingStones-Agency) • **Live:** [agency-r-seven.vercel.app](https://agency-r-seven.vercel.app) • **Ecosystem:** [mohslimm/Stepping-Stones](https://github.com/mohslimm/Stepping-Stones)
+* **Access:** Private Repository • **Live:** [agency-r-seven.vercel.app](https://agency-r-seven.vercel.app) • **Ecosystem:** [mohslimm/Stepping-Stones](https://github.com/mohslimm/Stepping-Stones)
 * **Stack:** `React` • `Vite` • `Node.js` • `Brand Systems` • `Client Showcases`
 * **Modular Agency Platform:** Central hub uniting domain-specific SaaS demos, luxury brand showcases, and conversion-focused interactive experiences.
 * **Multi-Vertical Templates:** Dedicated suites spanning Hospitality, Medical Clinics, Fine Dining, Real Estate, E-Commerce COD, and Wellness studios.
