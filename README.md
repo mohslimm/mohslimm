@@ -103,9 +103,9 @@ DevOps & Trading     :: Docker, GitHub Actions CI/CD, Linux/Alpine, MetaTrader 5
 <!-- STATS:START -->
 ```
 Profile          :: @mohslimm
-Public Repos     :: 26
+Public Repos     :: 17
 Followers        :: 2
-Last Auto-Sync   :: 2026-12-28 18:35 UTC
+Last Auto-Sync   :: 2026-12-29 16:14 UTC
 ```
 <!-- STATS:END -->
 
