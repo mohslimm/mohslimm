@@ -48,25 +48,25 @@ DevOps & Trading     :: Docker, GitHub Actions CI/CD, Linux/Alpine, MetaTrader 5
 * **Multi-Vertical Templates:** Dedicated suites spanning Hospitality, Medical Clinics, Fine Dining, Real Estate, E-Commerce COD, and Wellness studios.
 
 #### 03 // KACHEF — B2B Prospecting Radar & Voice AI Lead Engine
-* **Repository:** [mohslimm/Kachef](https://github.com/mohslimm/Kachef)
+* **Access:** Private Repository *(architecture & live demo available on request)*
 * **Stack:** `TypeScript` • `Voice AI` • `Lead Automation` • `CRM Pipeline`
 * **Automated Lead Discovery:** High-signal B2B prospecting engine designed to detect digital gaps and qualify local businesses at scale.
 * **AI Outreach Pipeline:** Combines structured lead enrichment with voice/messaging workflows for fast conversion into qualified meetings.
 
 #### 04 // AI TRADING BOT — Institutional-Grade MT5 Execution System
-* **Repository:** [mohslimm/ai-trading-bot](https://github.com/mohslimm/ai-trading-bot)
+* **Access:** Private Repository *(architecture & live demo available on request)*
 * **Stack:** `Python` • `FastAPI` • `MetaTrader 5` • `n8n Orchestration`
 * **Deterministic Execution Bridge:** Connects algorithmic decision pipelines directly to MetaTrader 5 via a typed FastAPI service layer.
 * **Workflow Orchestration:** Uses n8n pipelines for scheduled telemetry, alert routing, risk-check gating, and automated execution logging.
 
 #### 05 // STONELINK — Sales Cockpit & Outreach Automation
-* **Repository:** [mohslimm/StoneLink](https://github.com/mohslimm/StoneLink)
+* **Access:** Private Repository *(architecture & live demo available on request)*
 * **Stack:** `TypeScript` • `Next.js` • `Outreach Automation` • `Vercel`
 * **Unified Outreach Cockpit:** Centralizes prospect auditing, multi-channel follow-ups, and pipeline tracking inside one operator workspace.
 * **Structured Conversion Flows:** Streamlines discovery, audit reporting, and closing sequences for B2B service teams.
 
 #### 06 // EL-MOUHAMI-PRO — Legal Practice & Case Management System
-* **Repository:** [mohslimm/el-mouhami-pro](https://github.com/mohslimm/el-mouhami-pro)
+* **Access:** Private Repository *(architecture & live demo available on request)*
 * **Stack:** `TypeScript` • `Modern Web Stack` • `Case Workflows`
 * **Structured Docket Management:** Engineered for legal offices managing hearings, clients, deadlines, and document pipelines.
 * **Strict Domain Modeling:** Predictable state transitions and clean separation between administrative records and active litigation tasks.
