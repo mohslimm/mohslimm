@@ -42,7 +42,7 @@ DevOps & Trading     :: Docker, GitHub Actions CI/CD, Linux/Alpine, MetaTrader 5
 * **Performance-First Motion:** GPU-composited `transform`/`opacity` choreography respecting `prefers-reduced-motion`, modular architecture, and strict TypeScript typing.
 
 #### 02 // STEPPING STONES AGENCY — AI & Creative Agency Platform
-* **Repository:** [mohslimm/SteppingStones-Agency](https://github.com/mohslimm/SteppingStones-Agency) • **Ecosystem:** [mohslimm/Stepping-Stones](https://github.com/mohslimm/Stepping-Stones)
+* **Repository:** [mohslimm/SteppingStones-Agency](https://github.com/mohslimm/SteppingStones-Agency) • **Live:** [agency-r-seven.vercel.app](https://agency-r-seven.vercel.app) • **Ecosystem:** [mohslimm/Stepping-Stones](https://github.com/mohslimm/Stepping-Stones)
 * **Stack:** `React` • `Vite` • `Node.js` • `Brand Systems` • `Client Showcases`
 * **Modular Agency Platform:** Central hub uniting domain-specific SaaS demos, luxury brand showcases, and conversion-focused interactive experiences.
 * **Multi-Vertical Templates:** Dedicated suites spanning Hospitality, Medical Clinics, Fine Dining, Real Estate, E-Commerce COD, and Wellness studios.
@@ -60,7 +60,7 @@ DevOps & Trading     :: Docker, GitHub Actions CI/CD, Linux/Alpine, MetaTrader 5
 * **Workflow Orchestration:** Uses n8n pipelines for scheduled telemetry, alert routing, risk-check gating, and automated execution logging.
 
 #### 05 // STONELINK — Sales Cockpit & Outreach Automation
-* **Repository:** [mohslimm/StoneLink](https://github.com/mohslimm/StoneLink) • **Live:** [stonelink.vercel.app](https://stonelink.vercel.app)
+* **Repository:** [mohslimm/StoneLink](https://github.com/mohslimm/StoneLink)
 * **Stack:** `TypeScript` • `Next.js` • `Outreach Automation` • `Vercel`
 * **Unified Outreach Cockpit:** Centralizes prospect auditing, multi-channel follow-ups, and pipeline tracking inside one operator workspace.
 * **Structured Conversion Flows:** Streamlines discovery, audit reporting, and closing sequences for B2B service teams.
@@ -92,7 +92,7 @@ DevOps & Trading     :: Docker, GitHub Actions CI/CD, Linux/Alpine, MetaTrader 5
 #### 10 // ADDITIONAL PRODUCTION & CLIENT BUILDS
 * **AQUA NOVA** — [mohslimm/aquanova](https://github.com/mohslimm/aquanova) — Bespoke luxury plumbing & renovation showcase
 * **BAR-ASSISTANT** — [mohslimm/BAR-ASSISTANT](https://github.com/mohslimm/BAR-ASSISTANT) • [Live](https://mohslimm.github.io/BAR-ASSISTANT/) — Mixology companion & interactive bar management
-* **AUTOSHINE PRO** — [mohslimm/autoshine-pro](https://github.com/mohslimm/autoshine-pro) • [Live](https://autoshine-pro-five.vercel.app) — Auto detailing platform
+* **AUTOSHINE PRO** — [mohslimm/autoshine-pro](https://github.com/mohslimm/autoshine-pro) — Auto detailing platform
 * **TROPICAL BOAT** — [mohslimm/Tropical-boat](https://github.com/mohslimm/Tropical-boat) • [Live](https://tropical-boat.vercel.app) — Maritime charter & booking site
 * **PARFAIT VOYAGE** — [mohslimm/Parfait-Voyage](https://github.com/mohslimm/Parfait-Voyage) • [Live](https://parfait-voyage.vercel.app) — Travel agency showcase & booking flow
 
